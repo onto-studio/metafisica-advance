@@ -2,7 +2,7 @@
 
 Juego de rol con aspecto de consola portátil para aprender metafísica. Recorres una región donde cada pueblo vive obsesionado con un problema, coleccionas teorías, argumentos y conceptos, y ganas disputas contra quienes defienden otras posturas.
 
-**Jugar:** https://ontoterrorist.github.io/metafisica-advance/
+**Jugar:** https://onto-studio.github.io/metafisica-advance/
 
 ![Una disputa contra la Novicia Rosalina](captura-disputa.png)
 ![Universalia: el ágora y las casas con tema](captura-mapa.png)
